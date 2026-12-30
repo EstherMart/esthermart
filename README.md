@@ -12,13 +12,8 @@
 
 <div align="center">
 
-  <img height="180em" src="https://my-readme-stats-tawny.vercel.app/api?username=EstherMart&show_icons=true&hide_border=true&bg_color=1a1a1a&title_color=d162a4&icon_color=ff9a56&text_color=ffffff&border_color=ef7627&count_private=true" alt="EstherMart GitHub Stats" />
-
-  <img height="180em" src="https://my-readme-stats-tawny.vercel.app/api/top-langs/?username=EstherMart&layout=compact&hide_border=true&bg_color=1a1a1a&title_color=b55690&text_color=ffffff&border_color=d52d00&count_private=true" alt="EstherMart Top Languages" />
-
-  <br/>
-
   <img src="https://streak-stats.demolab.com?user=EstherMart&hide_border=true&background=1a1a1a&ring=D162A4&fire=FF9A56&currStreakLabel=EF7627&sideLabels=B55690&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff" alt="Streak" />
+
 </div>
 
 ---
